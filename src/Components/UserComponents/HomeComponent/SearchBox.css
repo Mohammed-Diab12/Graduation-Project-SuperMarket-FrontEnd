@@ -1,0 +1,235 @@
+.search-box {
+  position: relative;
+  width: 100%;
+  direction: rtl;
+}
+
+/* Form */
+.search-form {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 45px;
+  border: 2px solid var(--border-color);
+  border-radius: 25px;
+  padding: 0 6px 0 0px;
+  background: var(--bg-soft);
+  transition:
+    border-color 0.3s,
+    box-shadow 0.3s;
+  overflow: hidden;
+}
+
+.search-form:focus-within {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px
+    color-mix(in srgb, var(--primary-color) 12%, transparent);
+}
+
+.search-form input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 16px;
+  font-family: inherit;
+  color: var(--text-main, #222);
+  direction: rtl;
+  padding: 0 6px;
+}
+
+.search-form input::placeholder {
+  color: #989898;
+}
+
+/* Search button */
+.search-form button {
+  flex-shrink: 0;
+  width: 50px;
+  height: 100%;
+  border: none;
+  border-radius: 25px 3px 3px 25px;
+  background: var(--primary-color);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition:
+    background 0.3s,
+    transform 0.2s;
+}
+
+.search-form button:hover {
+  background: var(--primary-dark);
+  transform: scale(1.08);
+}
+
+.search-form button svg {
+  font-size: 25px;
+}
+
+/* Suggestions dropdown*/
+.suggestions {
+  position: absolute;
+  top: calc(100% + 5px);
+  right: 0;
+  left: 0;
+  background: var(--bg-main, #fff);
+  border: 2px solid var(--border-color, #e8e8e8);
+  border-radius: 16px;
+  list-style: none;
+  margin: 0;
+  padding: 6px;
+  z-index: 67;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.12);
+  animation: dropDown 0.3s ease;
+  overflow: hidden;
+}
+
+@keyframes dropDown {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/*  suggestion link */
+.suggestions a {
+  text-decoration: none;
+  display: block;
+}
+
+.suggestions li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 9px 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.15s;
+  direction: rtl;
+}
+
+.suggestions li:hover {
+  background: color-mix(in srgb, var(--primary-color) 8%, transparent);
+}
+
+/* Thumbnail */
+.suggestions li img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  border-radius: 8px;
+  border: 1px solid var(--border-color, #eee);
+  background: #fafafa;
+  padding: 3px;
+  flex-shrink: 0;
+}
+
+/* Text wrapper */
+.suggestions li div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  overflow: hidden;
+}
+
+/* Title */
+.suggestions li div span:first-child {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-main, #222);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Price */
+.suggestions li div span:last-child {
+  font-size: 14px;
+  color: #4caf50;
+  font-weight: 700;
+}
+
+.suggestions li div span:last-child::before {
+  content: "$";
+}
+
+/* Divider */
+.suggestions a + a {
+  border-top: 1px solid var(--border-color, #f0f0f0);
+  border-radius: 0;
+}
+
+.suggestions li:first-child {
+  border-radius: 10px 10px 0 0;
+}
+
+.suggestions li:last-child {
+  border-radius: 0 0 10px 10px;
+}
+
+.search-msg {
+  display: block;
+  text-align: center;
+  padding: 20px 10px;
+  font-size: 15px;
+  color: var(--text-main, #666);
+  background: transparent !important;
+  cursor: default;
+}
+
+.search-msg.no-results {
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.view-all-btn {
+  display: block;
+  text-align: center;
+  background: var(--primary-color, #333);
+  color: #fff;
+  padding: 10px;
+  margin-top: 8px;
+  border-radius: 10px !important;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 15px;
+  transition:
+    background 0.2s,
+    transform 0.1s;
+}
+
+.view-all-btn:hover {
+  background: var(--primary-dark, #000);
+  color: #fff;
+}
+
+.view-all-btn:active {
+  transform: scale(0.98);
+}
+
+/* ── Responsive ───────────────────────────── */
+@media (max-width: 768px) {
+  .search-box {
+    width: 100%;
+  }
+
+  .search-form {
+    height: 38px;
+  }
+
+  .search-form input {
+    font-size: 13px;
+  }
+
+  .suggestions li img {
+    width: 38px;
+    height: 38px;
+  }
+}

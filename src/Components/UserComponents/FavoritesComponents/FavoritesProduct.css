@@ -1,0 +1,264 @@
+.fav-page {
+  padding: 10px 0 60px;
+  min-height: 70vh;
+  font-family: Almarai;
+}
+
+/* Breadcrumb */
+.fav-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: #888;
+  margin-bottom: 5px;
+  flex-direction: row-reverse;
+  font-size: 15px;
+  background-color: var(--primary-light);
+  margin-top: 10px;
+  padding: 8px 12px;
+  border-radius: 10px;
+}
+
+.fav-breadcrumb a {
+  color: var(--primary-color);
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.fav-breadcrumb a:hover {
+  scale: 1.05;
+  color: var(--primary-dark);
+}
+
+.fav-breadcrumb svg {
+  opacity: 0.6;
+}
+
+/* Header row */
+.fav-header-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.fav-header-row h2 {
+  display: flex;
+  align-items: center;
+}
+
+.fav-header-row h2 svg {
+  color: #e53935;
+}
+
+.fav-count-badge {
+  background: #e53935;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 5px 12px 7px 12px;
+  border-radius: 20px;
+}
+
+/*  Empty state  */
+.fav-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 20px;
+  text-align: center;
+  gap: 14px;
+  animation: fadeInUp 0.4s ease;
+}
+
+.fav-empty-heart {
+  color: #e53935;
+  opacity: 0.2;
+  animation: heartbeat 1.6s ease infinite;
+}
+
+@keyframes heartbeat {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  30% {
+    transform: scale(1.15);
+  }
+  60% {
+    transform: scale(0.95);
+  }
+}
+
+.fav-empty h3 {
+  font-size: 1.4rem;
+  color: var(--text-main, #222);
+  margin: 0;
+}
+
+.fav-empty p {
+  color: #999;
+  font-size: 14px;
+  margin: 0;
+  line-height: 1.7;
+}
+
+.fav-empty-btn {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 12px 32px;
+  background: var(--primary-color);
+  color: #fff;
+  border-radius: 12px;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 700;
+  transition:
+    background 0.2s,
+    transform 0.15s;
+}
+
+.fav-empty-btn:hover {
+  background: var(--primary-dark);
+  transform: translateY(-2px);
+}
+
+/* ── Toolbar ──────────────────────────────── */
+.fav-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+/* Search */
+.fav-search-box {
+  position: relative;
+  flex: 1;
+  min-width: 200px;
+  max-width: 380px;
+}
+
+.fav-search-input {
+  width: 100%;
+  padding: 10px 38px 10px 14px;
+  border: 2px solid var(--border-color, #e8e8e8);
+  border-radius: 12px;
+  font-size: 14px;
+  font-family: inherit;
+  direction: rtl;
+  outline: none;
+  background: var(--bg-main, #fff);
+  color: var(--text-main, #222);
+  transition: border-color 0.2s;
+  box-sizing: border-box;
+}
+
+.fav-search-input:focus {
+  border-color: #e53935;
+}
+
+.fav-search-input:focus + .fav-search-icon {
+  color: #e53935;
+  opacity: 0.8;
+}
+.fav-search-input:hover {
+  border-color: #e53935;
+}
+.fav-search-icon {
+  position: absolute;
+  right: 11px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 15px;
+  pointer-events: none;
+  opacity: 0.45;
+}
+
+/* Clear all button */
+.fav-clear-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 18px;
+  border: 2px solid #fde8e8;
+  border-radius: 12px;
+  background: #fff5f5;
+  color: #e53935;
+  font-size: 13px;
+  font-family: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.fav-clear-btn:hover {
+  background: #e53935;
+  color: #fff;
+  border-color: #e53935;
+}
+
+.fav-clear-btn.confirm {
+  background: #e53935;
+  color: #fff;
+  border-color: #e53935;
+  animation: pulse 0.4s ease;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.04);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* Product grid */
+.fav-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+  animation: fadeInUp 0.35s ease;
+}
+
+/*  No results */
+.fav-no-results {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 60px 20px;
+  color: #aaa;
+  text-align: center;
+  font-size: 15px;
+}
+
+/* ── Responsive ─────*/
+@media (max-width: 768px) {
+  .fav-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .fav-search-box {
+    max-width: 100%;
+  }
+
+  .fav-clear-btn {
+    justify-content: center;
+  }
+
+  .fav-grid {
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 14px;
+  }
+}

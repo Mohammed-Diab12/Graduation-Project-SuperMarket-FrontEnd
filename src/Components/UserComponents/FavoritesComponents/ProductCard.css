@@ -1,0 +1,112 @@
+.fav-product-card {
+  border-color: #fde8e8 !important;
+  transition: 0.3s ease;
+}
+
+.fav-product-card:hover {
+  border-color: #e53935 !important;
+  transform: translateY(-5px);
+}
+
+/* Heart badge*/
+.fav-heart-badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #e53935;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 4px 9px 4px 7px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  z-index: 2;
+}
+
+/* push image down */
+.fav-product-card .img-product {
+  margin-top: 25px;
+}
+
+/* Bottom btns action */
+.fav-card-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+  align-items: center;
+}
+
+/* Add-to-cart button */
+.fav-cart-btn {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 9px 10px;
+  border: none;
+  border-radius: 10px;
+  background: var(--primary-color);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 400;
+  font-family: inherit;
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    transform 0.15s;
+}
+
+.fav-cart-btn:hover {
+  background: var(--primary-dark);
+  transform: translateY(-1px);
+}
+
+/* Already-in-cart state */
+.fav-cart-btn--in {
+  background: #4caf50;
+}
+
+.fav-cart-btn--in:hover {
+  background: #388e3c;
+}
+
+/* Remove-from-favorites icon button */
+.fav-remove-btn {
+  width: 40px;
+  height: 38px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #fde8e8;
+  border-radius: 10px;
+  background: #fff5f5;
+  color: #e53935;
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    transform 0.15s;
+}
+
+.fav-remove-btn:hover {
+  background: #e53935;
+  color: #fff;
+  border-color: #e53935;
+  transform: scale(1.1);
+}
+
+/* ── Responsive ───────────────────────────── */
+@media (max-width: 768px) {
+  .fav-cart-btn {
+    font-size: 12px;
+    padding: 7px 8px;
+  }
+
+  .fav-remove-btn {
+    width: 34px;
+    height: 34px;
+  }
+}

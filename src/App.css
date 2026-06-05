@@ -1,38 +1,26 @@
-.App {
-  text-align: center;
+@font-face {
+  font-family: Cairo;
+  src: url("/public/fonts/Cairo/Cairo-Black.ttf");
+  font-weight: 900;
+}
+@font-face {
+  font-family: Cairo;
+  src: url("/public/fonts/Cairo/Cairo-Bold.ttf");
+  font-weight: 700;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+@font-face {
+  font-family: Almarai;
+  src: url("/public/fonts/Almarai/Almarai-Regular.ttf");
+  font-weight: 400;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+@font-face {
+  font-family: Almarai;
+  src: url("/public/fonts/Almarai/Almarai-Light.ttf");
+  font-weight: 200;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+#test {
+  direction: rtl;
 }

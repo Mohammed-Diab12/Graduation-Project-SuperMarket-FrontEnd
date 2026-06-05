@@ -7,10 +7,12 @@
   /* ألوان الخلفيات */
   --bg-main: #ffffff; /* الخلفية الأساسية بيضاء */
   --bg-soft: #f8f9fa; /* خلفية رمادية خفيفة للفواصل */
+  --bg-gray: #e6e6e6;
 
   /* ألوان النصوص */
   --text-main: #2c3e50; /* لون النص الأساسي (كحلي غامق) */
   --text-muted: #7f8c8d; /* لون النصوص الفرعية أو المساعدة */
+  --text-white: var(--bg-main);
 
   /* ألوان العناصر التفاعلية والحدود */
   --border-color: #e0e0e0; /* لون الحدود الخفيفة */
@@ -23,6 +25,8 @@
 }
 
 body {
+  direction: rtl;
+  background-color: var(--bg-main);
   margin: 0;
   font-family:
     -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen", "Ubuntu",
@@ -31,29 +35,16 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
-@font-face {
-  font-family: Cairo;
-  src: url("/public/fonts/Cairo/Cairo-Black.ttf");
-  font-weight: 900;
-}
-@font-face {
-  font-family: Cairo;
-  src: url("/public/fonts/Cairo/Cairo-Bold.ttf");
-  font-weight: 700;
+code {
+  font-family:
+    source-code-pro, Menlo, Monaco, Consolas, "Courier New", monospace;
 }
 
-@font-face {
-  font-family: Almarai;
-  src: url("/public/fonts/Almarai/Almarai-Regular.ttf");
-  font-weight: 400;
-}
-
-@font-face {
-  font-family: Almarai;
-  src: url("/public/fonts/Almarai/Almarai-Light.ttf");
-  font-weight: 200;
-}
-
-#test {
-  direction: rtl;
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--text-main);
 }

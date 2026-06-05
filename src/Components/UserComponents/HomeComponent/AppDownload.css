@@ -1,0 +1,61 @@
+.app-download-bar {
+  padding: 30px 0;
+  border-top: 1px solid var(--border-color);
+  background-color: #fff;
+  margin-top: 70px;
+}
+
+/* تنسيق أزرار المتاجر */
+.store-badge {
+  height: 40px;
+  cursor: pointer;
+  transition: transform 0.2s;
+  margin: 0px 2px;
+}
+
+.store-badge:hover {
+  transform: scale(1.05);
+}
+
+/* تنسيق النصوص */
+.main-text {
+  font-weight: 600 !important;
+  color: #333;
+}
+
+.sub-text {
+  color: #888;
+  display: block;
+  font-size: 0.95rem !important;
+}
+
+/* تنسيق قسم الهاتف */
+.phone-number {
+  font-weight: 700 !important;
+  color: var(--primary-dark);
+  line-height: 1.2 !important;
+}
+
+.phone-icon-wrapper {
+  background-color: #f0f7f6;
+  padding: 12px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.phone-icon {
+  color: var(--primary-color);
+  font-size: 28px !important;
+}
+
+.phone-content {
+  padding: 0px 20px;
+}
+
+@media (max-width: 900px) {
+  .app-download-bar {
+    text-align: center;
+  }
+}

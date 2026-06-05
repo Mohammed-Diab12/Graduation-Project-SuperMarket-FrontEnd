@@ -1,0 +1,90 @@
+.custom-footer {
+  background-color: var(--primary-dark);
+  padding: 60px 0 30px 0;
+  border-top: 2px solid var(--border-color);
+  font-family: "Cairo", sans-serif;
+}
+
+.footer-title {
+  color: var(--bg-main);
+  font-weight: 700 !important;
+  margin-bottom: 25px !important;
+  position: relative;
+  font-size: 1.1rem !important;
+}
+
+.footer-title::after {
+  content: "";
+  position: absolute;
+  bottom: -8px;
+  right: 0;
+  width: 40px;
+  height: 3px;
+  background-color: #dedede;
+  border-radius: 2px;
+}
+
+.footer-links a {
+  color: var(--bg-main) !important;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #2e7d32 !important;
+  padding-right: 8px;
+}
+
+.social-icon-btn {
+  color: #555 !important;
+  transition:
+    transform 0.3s ease,
+    color 0.3s ease !important;
+  background-color: var(--primary-light) !important;
+  margin-left: 8px !important;
+}
+
+.social-icon-btn:hover {
+  color: #fff !important;
+  transform: translateY(-3px);
+}
+
+.facebook:hover {
+  background-color: #1877f2 !important; /* لون فيسبوك الرسمي */
+  color: #ffffff !important;
+  box-shadow: 0 10px 20px rgba(24, 119, 242, 0.3);
+}
+
+.instagram:hover {
+  background: radial-gradient(
+    circle at 30% 107%,
+    #fdf497 0%,
+    #fdf497 5%,
+    #fd5949 45%,
+    #d6249f 60%,
+    #285aeb 90%
+  ) !important;
+  color: #ffffff !important;
+  box-shadow: 0 10px 20px rgba(214, 36, 159, 0.3); /* ظل بلون وردي خفيف */
+}
+
+.footer-bottom {
+  color: var(--bg-main);
+}
+
+@media (max-width: 600px) {
+  .footer-title {
+    text-align: center;
+  }
+  .footer-title::after {
+    right: 50%;
+    transform: translateX(50%);
+  }
+  .footer-links {
+    align-items: center;
+    margin-bottom: 30px;
+  }
+  .social-icon-btn {
+    margin: 0 4px !important;
+  }
+}
